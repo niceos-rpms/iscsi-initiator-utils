@@ -1,0 +1,77 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "iscsi-initiator-utils",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "6.2.1.10-1",
+        "old": "6.2.1.10-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "iscsi-initiator-utils",
+        "old": "iscsi-initiator-utils"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "6.2.1.10",
+        "old": "6.2.1.10"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 15,
+      "old_total": 15,
+      "removed": [],
+      "unchanged": [
+        "0001-meson-don-t-hide-things-with-Wno-all.patch",
+        "0002-Currently-when-iscsi.service-is-installed-it-creates.patch",
+        "0003-Use-DBROOT-in-iscsi-starter.-Include-iscsi-starter-i.patch",
+        "0004-fix-systemctl-path-in-iscsi-starter.service.patch",
+        "0005-improved-onboot-and-shutdown-services.patch",
+        "0006-iscsid.conf-Fedora-Red-Hat-defaults.patch",
+        "0007-Disable-Data-Digests.patch",
+        "0008-Revert-iscsiadm-return-error-when-login-fails.patch",
+        "0009-Coverity-scan-fixes.patch",
+        "0101-libiscsi.patch",
+        "0102-libiscsi-introduce-sessions-API.patch",
+        "0104-libiscsi-build-fixes.patch",
+        "04-iscsi",
+        "iscsi-tmpfiles.conf",
+        "open-iscsi-2.1.11.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "112a884f87732ae9c279863995dec0b868760ebcb03e0cf4eb888939fdfcce2e",
+      "exists_in_core": true,
+      "new_sha256": "112a884f87732ae9c279863995dec0b868760ebcb03e0cf4eb888939fdfcce2e",
+      "old_lock_sha256": "112a884f87732ae9c279863995dec0b868760ebcb03e0cf4eb888939fdfcce2e"
+    },
+    "spec_file": "iscsi-initiator-utils.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "iscsi-initiator-utils",
+  "run_id": "20260427T175349Z"
+}

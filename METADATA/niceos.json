@@ -1,0 +1,295 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:open-iscsi:open-iscsi:*:*:*:*:*:*:*:*",
+      "reason": "github open-iscsi/open-iscsi"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:iscsi-initiator-utils:iscsi-initiator-utils:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "bison",
+      "doxygen",
+      "flex",
+      "gcc",
+      "git",
+      "isns-utils-devel",
+      "kmod-devel",
+      "libtool",
+      "make",
+      "meson",
+      "ninja-build",
+      "openssl-devel",
+      "pkgconfig",
+      "python3-devel",
+      "python3-setuptools",
+      "systemd-devel",
+      "util-linux-devel"
+    ],
+    "Conflicts": [
+      "NetworkManager < 1.20"
+    ],
+    "Requires": [
+      "iscsi-initiator-utils = 6.2.1.10-1",
+      "iscsi-initiator-utils-iscsiuio >= 6.2.1.10-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/iscsi-initiator-utils@6.2.1.10-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "14105cb51020be31c45db3195815d888f4f16c395e8e9229a1e8bb7b6907616b",
+  "metadata_format": 2,
+  "package_dir": "iscsi-initiator-utils",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/iscsi-initiator-utils.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "open-iscsi-2.1.11.tar.gz",
+        "gost12": "480283d1db2ca269ffe566e60445a909194af86c355f37467b01cf90703e9fff",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "open-iscsi-2.1.11.tar.gz",
+        "remote_url": null,
+        "sha256": "f288d1823b15782432608e5f53723159562e2c44e9a72b40fe15a5ca064ac86a",
+        "size": 644204,
+        "token": "open-iscsi-2.1.11.tar.gz",
+        "wanted": "open-iscsi-2.1.11.tar.gz"
+      },
+      {
+        "dst_name": "04-iscsi",
+        "gost12": "abe287d6b72c34c8ed057833e66343289d8e036fcd96c097bd55f93e4ef0102c",
+        "index": 4,
+        "kind": "Source",
+        "pool_path": "04-iscsi",
+        "remote_url": "https://src.fedoraproject.org/rpms/iscsi-initiator-utils/raw/rawhide/f/04-iscsi",
+        "sha256": "7973dbc4f86506289fcf64255475598a9c6e153465c73633589961d96d2621af",
+        "size": 100,
+        "token": "https://src.fedoraproject.org/rpms/iscsi-initiator-utils/raw/rawhide/f/04-iscsi",
+        "wanted": "04-iscsi"
+      },
+      {
+        "dst_name": "iscsi-tmpfiles.conf",
+        "gost12": "dc5b4ba5daa9f4bc3e59431496feea44181fd792cefc2c7882bbd071a70615c7",
+        "index": 5,
+        "kind": "Source",
+        "pool_path": "iscsi-tmpfiles.conf",
+        "remote_url": "https://src.fedoraproject.org/rpms/iscsi-initiator-utils/raw/rawhide/f/iscsi-tmpfiles.conf",
+        "sha256": "fd7766bfba489e4de4cc57713014c2a92c06164b49b135b97c8da679832e7146",
+        "size": 75,
+        "token": "https://src.fedoraproject.org/rpms/iscsi-initiator-utils/raw/rawhide/f/iscsi-tmpfiles.conf",
+        "wanted": "iscsi-tmpfiles.conf"
+      },
+      {
+        "dst_name": "0001-meson-don-t-hide-things-with-Wno-all.patch",
+        "gost12": "4d865270c282d827f7163961a0cbb495ecd6b1571815da4bc5f1a418d7f5b130",
+        "index": 1,
+        "kind": "Patch",
+        "pool_path": "0001-meson-don-t-hide-things-with-Wno-all.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/iscsi-initiator-utils/raw/rawhide/f/0001-meson-don-t-hide-things-with-Wno-all.patch",
+        "sha256": "deb014fdde3233cbb7402d3662a44df52396539e73c07f6ff58902164224e6ce",
+        "size": 947,
+        "token": "https://src.fedoraproject.org/rpms/iscsi-initiator-utils/raw/rawhide/f/0001-meson-don-t-hide-things-with-Wno-all.patch",
+        "wanted": "0001-meson-don-t-hide-things-with-Wno-all.patch"
+      },
+      {
+        "dst_name": "0002-Currently-when-iscsi.service-is-installed-it-creates.patch",
+        "gost12": "5d223a84d8439b52e159e620349e66abc872ad6c38a8f55afec741368bd103f2",
+        "index": 2,
+        "kind": "Patch",
+        "pool_path": "0002-Currently-when-iscsi.service-is-installed-it-creates.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/iscsi-initiator-utils/raw/rawhide/f/0002-Currently-when-iscsi.service-is-installed-it-creates.patch",
+        "sha256": "129784f9d43b102c6d69a9f7f9e5ae4b86803fa818e0ede7b1552ec397285fec",
+        "size": 2276,
+        "token": "https://src.fedoraproject.org/rpms/iscsi-initiator-utils/raw/rawhide/f/0002-Currently-when-iscsi.service-is-installed-it-creates.patch",
+        "wanted": "0002-Currently-when-iscsi.service-is-installed-it-creates.patch"
+      },
+      {
+        "dst_name": "0003-Use-DBROOT-in-iscsi-starter.-Include-iscsi-starter-i.patch",
+        "gost12": "c589636a01a7574f857e74958af0c17caf24d803af59273ed52da364b52c340f",
+        "index": 3,
+        "kind": "Patch",
+        "pool_path": "0003-Use-DBROOT-in-iscsi-starter.-Include-iscsi-starter-i.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/iscsi-initiator-utils/raw/rawhide/f/0003-Use-DBROOT-in-iscsi-starter.-Include-iscsi-starter-i.patch",
+        "sha256": "6e57e6f86c5bcb792693f218dd40d4325113e87af765b6d366e7bd5f602e0c42",
+        "size": 2043,
+        "token": "https://src.fedoraproject.org/rpms/iscsi-initiator-utils/raw/rawhide/f/0003-Use-DBROOT-in-iscsi-starter.-Include-iscsi-starter-i.patch",
+        "wanted": "0003-Use-DBROOT-in-iscsi-starter.-Include-iscsi-starter-i.patch"
+      },
+      {
+        "dst_name": "0004-fix-systemctl-path-in-iscsi-starter.service.patch",
+        "gost12": "d3b9a5ca21f6af6deda8cb7f0053c4cb0061880f8caa77a5f28ecd98f93f213e",
+        "index": 4,
+        "kind": "Patch",
+        "pool_path": "0004-fix-systemctl-path-in-iscsi-starter.service.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/iscsi-initiator-utils/raw/rawhide/f/0004-fix-systemctl-path-in-iscsi-starter.service.patch",
+        "sha256": "37bd0adbd56c01891f3d11cac1875543afc81fda54a64c7d6eb48a6389fc668e",
+        "size": 844,
+        "token": "https://src.fedoraproject.org/rpms/iscsi-initiator-utils/raw/rawhide/f/0004-fix-systemctl-path-in-iscsi-starter.service.patch",
+        "wanted": "0004-fix-systemctl-path-in-iscsi-starter.service.patch"
+      },
+      {
+        "dst_name": "0005-improved-onboot-and-shutdown-services.patch",
+        "gost12": "af09b1a28a2290caf66c50992a4597c051b7822af11c9f4dc6bf459b5c39786c",
+        "index": 5,
+        "kind": "Patch",
+        "pool_path": "0005-improved-onboot-and-shutdown-services.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/iscsi-initiator-utils/raw/rawhide/f/0005-improved-onboot-and-shutdown-services.patch",
+        "sha256": "2a62e8868195eb580d6dca50ff44a908c4fdbaa5e10b0270e9f0d1eff1c4b876",
+        "size": 4803,
+        "token": "https://src.fedoraproject.org/rpms/iscsi-initiator-utils/raw/rawhide/f/0005-improved-onboot-and-shutdown-services.patch",
+        "wanted": "0005-improved-onboot-and-shutdown-services.patch"
+      },
+      {
+        "dst_name": "0006-iscsid.conf-Fedora-Red-Hat-defaults.patch",
+        "gost12": "00b75623658d27753b52c7b2909daeaf19448559a0f49119efff6b15c943f406",
+        "index": 6,
+        "kind": "Patch",
+        "pool_path": "0006-iscsid.conf-Fedora-Red-Hat-defaults.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/iscsi-initiator-utils/raw/rawhide/f/0006-iscsid.conf-Fedora-Red-Hat-defaults.patch",
+        "sha256": "f8780f9cf5f28b2cafde0ecfa13152e21958549ca08b1800ba8f855a474a19ce",
+        "size": 1128,
+        "token": "https://src.fedoraproject.org/rpms/iscsi-initiator-utils/raw/rawhide/f/0006-iscsid.conf-Fedora-Red-Hat-defaults.patch",
+        "wanted": "0006-iscsid.conf-Fedora-Red-Hat-defaults.patch"
+      },
+      {
+        "dst_name": "0007-Disable-Data-Digests.patch",
+        "gost12": "d4becd0a7a364234c662e9126e9ed5531be09aaf63602c7da18db838dfd87680",
+        "index": 7,
+        "kind": "Patch",
+        "pool_path": "0007-Disable-Data-Digests.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/iscsi-initiator-utils/raw/rawhide/f/0007-Disable-Data-Digests.patch",
+        "sha256": "c7c3310bbdedd43121c1323f25e92f4e32c03b0fa00e9f0e511c4a2e697f1495",
+        "size": 2578,
+        "token": "https://src.fedoraproject.org/rpms/iscsi-initiator-utils/raw/rawhide/f/0007-Disable-Data-Digests.patch",
+        "wanted": "0007-Disable-Data-Digests.patch"
+      },
+      {
+        "dst_name": "0008-Revert-iscsiadm-return-error-when-login-fails.patch",
+        "gost12": "8617bb69aecfc11d9c540f2e6a89eef7547e59c072db5a9fce98e292fb86d8bf",
+        "index": 8,
+        "kind": "Patch",
+        "pool_path": "0008-Revert-iscsiadm-return-error-when-login-fails.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/iscsi-initiator-utils/raw/rawhide/f/0008-Revert-iscsiadm-return-error-when-login-fails.patch",
+        "sha256": "5e5234f35173e034ba85179f2af6d5fb61821039eaad597c858a6846b2e56da1",
+        "size": 1021,
+        "token": "https://src.fedoraproject.org/rpms/iscsi-initiator-utils/raw/rawhide/f/0008-Revert-iscsiadm-return-error-when-login-fails.patch",
+        "wanted": "0008-Revert-iscsiadm-return-error-when-login-fails.patch"
+      },
+      {
+        "dst_name": "0009-Coverity-scan-fixes.patch",
+        "gost12": "ca4986707b370bd21a6b6a83a28b9ca8dee26b42445bef90d67869e0c73f7dbc",
+        "index": 9,
+        "kind": "Patch",
+        "pool_path": "0009-Coverity-scan-fixes.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/iscsi-initiator-utils/raw/rawhide/f/0009-Coverity-scan-fixes.patch",
+        "sha256": "4a98a04ded98f3801c685a1603f4e052f8fd02cb6912c67135a5f3e46da52099",
+        "size": 1733,
+        "token": "https://src.fedoraproject.org/rpms/iscsi-initiator-utils/raw/rawhide/f/0009-Coverity-scan-fixes.patch",
+        "wanted": "0009-Coverity-scan-fixes.patch"
+      },
+      {
+        "dst_name": "0101-libiscsi.patch",
+        "gost12": "69bad070967902e9246e769de6201b6df78f5093431757976eebdc1733006776",
+        "index": 101,
+        "kind": "Patch",
+        "pool_path": "0101-libiscsi.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/iscsi-initiator-utils/raw/rawhide/f/0101-libiscsi.patch",
+        "sha256": "fdf92c29f75c174e87d093bf8d13ccc37a693b9c2d886305d652ce18eeec0ec1",
+        "size": 140923,
+        "token": "https://src.fedoraproject.org/rpms/iscsi-initiator-utils/raw/rawhide/f/0101-libiscsi.patch",
+        "wanted": "0101-libiscsi.patch"
+      },
+      {
+        "dst_name": "0102-libiscsi-introduce-sessions-API.patch",
+        "gost12": "2800be1ed83db9a0d6ef21725681dc8b8008a1424c55854847f9a17bbd7fa4c0",
+        "index": 102,
+        "kind": "Patch",
+        "pool_path": "0102-libiscsi-introduce-sessions-API.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/iscsi-initiator-utils/raw/rawhide/f/0102-libiscsi-introduce-sessions-API.patch",
+        "sha256": "307bd5c61736434db5de70228122dc1afb4df07cf8b4b6aad5180081b73183f3",
+        "size": 8792,
+        "token": "https://src.fedoraproject.org/rpms/iscsi-initiator-utils/raw/rawhide/f/0102-libiscsi-introduce-sessions-API.patch",
+        "wanted": "0102-libiscsi-introduce-sessions-API.patch"
+      },
+      {
+        "dst_name": "0104-libiscsi-build-fixes.patch",
+        "gost12": "505662281a524f1862625e30ccd8a47b22a5a16a34b0b035d79f7c87a7efb223",
+        "index": 104,
+        "kind": "Patch",
+        "pool_path": "0104-libiscsi-build-fixes.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/iscsi-initiator-utils/raw/rawhide/f/0104-libiscsi-build-fixes.patch",
+        "sha256": "589a70b570e51ff9ddf3eaa9f7bdb12c4e10c1c428b3f7ef1b903ce50ce87966",
+        "size": 2997,
+        "token": "https://src.fedoraproject.org/rpms/iscsi-initiator-utils/raw/rawhide/f/0104-libiscsi-build-fixes.patch",
+        "wanted": "0104-libiscsi-build-fixes.patch"
+      }
+    ],
+    "patches_total": 12,
+    "sources_total": 3,
+    "total": 15
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "6.2.1.10-1",
+    "gost12": "5098241e3c00236ebf39cf2bb7b1153c2b68e4b0d6fd445d2c540f874f777e59",
+    "license": "GPL-2.0-or-later",
+    "name_tag": "iscsi-initiator-utils",
+    "preprocessed_sha256": "1307f69353f4b5af59c8a2cc655233034c98b36494f6cda9bd3bca09ed465ba0",
+    "release": "1",
+    "sha256": "112a884f87732ae9c279863995dec0b868760ebcb03e0cf4eb888939fdfcce2e",
+    "summary": "iSCSI initiator utilities",
+    "url": "https://github.com/open-iscsi/open-iscsi",
+    "version": "6.2.1.10"
+  },
+  "upstream_hints": {
+    "github": [
+      "open-iscsi/open-iscsi"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "src.fedoraproject.org"
+    ]
+  }
+}
